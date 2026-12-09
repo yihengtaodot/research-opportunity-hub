@@ -3,8 +3,8 @@
     "name": "Research Opportunity Hub — demo dataset",
     "version": "v1",
     "schema_version": "1.0",
-    "updated_at": "2026-11-18",
-    "entries": 18,
+    "updated_at": "2026-12-08",
+    "entries": 17,
     "source_of_truth": "This file. index.html loads it at runtime; there is no other copy of the data.",
     "note": "Listings added in Oct 2026 were checked against official program pages; several deadlines are confirmed (e.g. DOE SULI Jan 6 2027, IGS Percy Grant Nov 29 2026). Six listings carry representative dates, flagged with deadline_type: \"estimated\" and shown as '(est.)' on the site. Always confirm details on the linked official page before applying.",
     "added_at_note": "added_at values are synthetic: the legacy data only had an integer sort order (added). Dates were generated to preserve that order, with the newest entry on 2026-10-22 (the date it was committed) and each earlier entry one day before. Use added_at for ordering only until real dates are recorded."
@@ -80,9 +80,9 @@
       "org": "Office of Undergraduate Research & Scholarships (OURS)",
       "type": "URAP",
       "status": "open",
-      "deadline": "2027-02-02",
+      "deadline": "2027-01-25",
       "deadline_type": "estimated",
-      "deadline_note": "Representative date — applications open for a two-week window after the first day of the spring semester",
+      "deadline_note": "Estimated — Spring 2027 dates not yet published. URAP's student application usually opens on the first Friday of the term and closes on the Monday of the second week of classes (Spring 2026: Jan 16–26).",
       "majors": [
         "Open to All Majors"
       ],
@@ -95,44 +95,14 @@
       "description": "Work directly with faculty and research staff on cutting-edge projects across every school and college at Berkeley. Apprentices deepen their knowledge in an area of special interest while experiencing life in a research community.",
       "responsibilities": "Varies by project — lab work, data analysis, fieldwork, literature review, participant recruitment, and more.",
       "requirements": "Online application via the URAP portal, including a statement of interest and research-relevant coursework.",
-      "process": "Browse spring projects on the URAP portal when the application window opens; interview with mentors; file a Learning Contract if selected.",
+      "process": "Apply through the single URAP application (https://research.berkeley.edu/urap/application/). Each semester you may apply to up to 3 faculty mentors, with one application per mentor and a separate statement of interest (about 450 words) for each project. Spring projects are posted from late December.",
       "funding": "Academic credit — 1 unit per 3 hours of research per week (up to 4 units/term)",
       "location": "Berkeley, CA · Varies by project",
       "source": "https://research.berkeley.edu/urap/application/",
       "source_name": "URAP application page",
       "keywords": "urap apprentice faculty mentor research credit",
-      "verified_at": "2026-10-01",
+      "verified_at": "2026-12-08",
       "added_at": "2026-10-13"
-    },
-    {
-      "id": "urap-fall-2026",
-      "title": "Undergraduate Research Apprentice Program (URAP) — Fall 2026",
-      "org": "Office of Undergraduate Research & Scholarships (OURS)",
-      "type": "URAP",
-      "status": "closed",
-      "deadline": null,
-      "deadline_type": "closed",
-      "deadline_note": "",
-      "majors": [
-        "Open to All Majors"
-      ],
-      "research_areas": [
-        "Interdisciplinary"
-      ],
-      "dept": "Office of Undergraduate Research",
-      "eligibility": "Matriculated UC Berkeley undergraduates",
-      "level": "All undergraduate levels",
-      "description": "The Fall 2026 URAP application window (including the extended application) has closed. Watch for the Spring 2027 cycle, which opens for a two-week window after the first day of the spring semester.",
-      "responsibilities": "See the Spring 2027 listing for program details.",
-      "requirements": "—",
-      "process": "Applications are closed for this cycle.",
-      "funding": "Academic credit — 1 unit per 3 hours of research per week (up to 4 units/term)",
-      "location": "Berkeley, CA · Varies by project",
-      "source": "https://research.berkeley.edu/urap/application/",
-      "source_name": "URAP application page",
-      "keywords": "urap apprentice closed",
-      "verified_at": "2026-10-01",
-      "added_at": "2026-10-05"
     },
     {
       "id": "superb-2027",
@@ -272,30 +242,30 @@
       "org": "College of Computing, Data Science, and Society (CDSS)",
       "type": "Research Program",
       "status": "open",
-      "deadline": null,
-      "deadline_type": "rolling",
-      "deadline_note": "Applications posted before the start of each semester",
+      "deadline": "2027-01-08",
+      "deadline_type": "fixed",
+      "deadline_note": "Spring 2027 student application deadline (Data Discovery student-researchers page). Projects are posted Dec 15, 2026.",
       "majors": [
-        "Computer Science",
+        "Open to All Majors",
         "Data Science",
-        "Open to All Majors"
+        "Computer Science"
       ],
       "research_areas": [
         "Data Science"
       ],
       "dept": "CDSS",
-      "eligibility": "UC Berkeley undergraduates · all majors welcome",
+      "eligibility": "UC Berkeley undergraduates in any major (visiting and concurrent enrollment students are not eligible)",
       "level": "All undergraduate levels",
       "description": "Semester-long, team-based data science projects with industry, government, nonprofit, and academic partners. Past projects include visualizing natural-disaster data with the SF Chronicle, predicting train delays with BART using ML, and NLP for personalized treatment plans with UCSF. 1,000+ projects over 10 years.",
       "responsibilities": "Work in a small student team on a partner-led project; weekly team meetings; end-of-semester showcase.",
-      "requirements": "Online application on the CDSS Undergraduate Student Opportunities Application Hub; teams are matched by research interests.",
-      "process": "Apply before the semester starts; project matching is done by program staff.",
+      "requirements": "DDMatch profile plus an application for each project you choose.",
+      "process": "Apply through DDMatch (https://ddmatch.cdss.berkeley.edu/). You may apply to up to 10 projects but can join only one.",
       "funding": "Academic credit (student researcher roles are unpaid)",
       "location": "Berkeley, CA · Team-based",
-      "source": "https://star.berkeley.edu/resources/data-science-discovery-program",
-      "source_name": "Discovery program listing (STAR Berkeley)",
+      "source": "https://ddmatch.cdss.berkeley.edu/",
+      "source_name": "DDMatch (Data Discovery application portal)",
       "keywords": "discovery data science team project nlp machine learning",
-      "verified_at": "2026-10-01",
+      "verified_at": "2026-12-08",
       "added_at": "2026-10-08"
     },
     {
